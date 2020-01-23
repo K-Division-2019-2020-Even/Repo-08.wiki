@@ -23,3 +23,28 @@
 |2.|Cost|Machine should be built with maximum budget of 4000 rupees|
 |3.|Minimum depth to be dug|3-4 cms|
 |4.|Materials to be used| Materials used to build, must be durable, low cost and light weight|
+
+## 1.3 Identifying client's objectives
+|Sl.no|Objectives|
+|-----|----------|
+|1.|Machine should be Semi-automatic.|
+|2.|Machine should be portable.|
+|3.|Machine should be durable.|
+|4.|Machine should be User-friendly.|
+
+### _Problem definition version 1.1_:-
+Design a semi-automatic land dwelling bot which is able to dwell in the sand and it should be portable and user friendly.
+
+## 1.4 Identify constraints
+|Sl.no|Constaints|
+|-----|----------|
+|1.|It should be less than 2kgs.|
+|2.|It should be less than 50cm.|
+|3.|It should give minimum of 3 hours of backup.|
+|4.|Cost should be within 4000.|
+|5.|It should be durable to dig the sand.|
+|6.|It should be capable of detecting the objects within 15cms.|
+
+### _Problem definition version 1.2_:- 
+Design a semi-automatic land dwelling bot which capable of dwelling in sand and can detect the objects within 15cms. The cost of bot should not exceed 4000 rupees and should be portable and user friendly. It should have a minimum battery backup of 3 hours.
+
