@@ -21,7 +21,7 @@
 
 ## Existing Land dwelling Bots
 ## SAND SWIMMING lizard bot
-### The basic mechanical design of device is adapted from  lizard robots [25] which consisted of repeated modules (motors) each with a single joint that permit angular excursions in a plane and connected via identical links.  Each module consists of a servomotor attached to an aluminium bracket and is connected to adjacent motors via the brackets. The wire bundle that routes power and control signals to each motor was run atop each module over the length of the device and strain relieved at the last (tail) segment. For convenience and to maintain a reasonable size,  employes 6 standard size servomotors and a dummy segment (the head) with the same weight and form factor as the motor segments for a total of 7 segments .
+### The basic mechanical design of device is adapted from  lizard robots [25] which consisted of repeated modules (motors) each with a single joint that permit angular excursions in a plane and connected via identical links.  Each module consists of a servomotor attached to an aluminium bracket and is connected to adjacent motors via the brackets. The wire bundle that routes power and control signals to each motor was run atop each module over the length of the device and  strain relieved at the last (tail) segment. For convenience and to maintain a reasonable size,  employes 6 standard size servomotors and a dummy segment (the head) with the same weight and form factor as the motor segments for a total of 7 segments .
 
 ![](https://i.ytimg.com/vi/9mwJsGbTkOk/hqdefault.jpg)
 
@@ -29,8 +29,8 @@
 ### Servomotors are powered in parallel from a 7.4 V, 30 A supply. The pulse width based control signal for each motor is generated in LabVIEW using Eqn. 3 as a multiplexed signal, output from a PCI-card (NI-6230), and connected to the clock input of a decade counter (CD4017BC) which functions as a demultiplexer and distributes a control pulse to each motor every 20 ms. 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStQcYq97eo4jWIyeyfETOlW4w9CcEqQYBRLt8_6Fg5TtRxtu9l&s)
-* 
-##  Land dwellig Snake bot
+ 
+##  Land dwelling Snake bot
 ### It is made with off-the-shelf parts and is capable of several different modes of locomotion, including slithering, inch worm, sidewinding and rolling. (The rolling configuration involves the snake curling itself into a vertical loop and rolling like a wheel. See the last section in the video above.) The snake contains 12 segments actuated by servo motors and joined with metal brackets. The servos are controlled by an Arduino Mega and powered by a 7.4 volt battery pack. A four button keyfob transmitter provides remote control for the snake. The snake is also capable of autonomous movement. Such a robot can be constructed with many different types of servos and brackets.
 
 
@@ -39,9 +39,8 @@
 
 
 ## Simple DIY Project
+   ### Take thick plastic sheet ,and cut according to the dimension 
 
 
 
-
- ![](https://github.com/K-Division-2019-2020-Even/Repo-08/commit/b03caf90f8cd1be9609fc2f2385111de4567e856)
 
