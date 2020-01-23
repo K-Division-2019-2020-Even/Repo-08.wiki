@@ -48,7 +48,7 @@
  ##  Basic materials required for building a robot are as follows: 
    |SI.NO|    COMPONENT USED   |  CATEGORY  |                                  WORKING                              |
    |-----|---------------------|------------|-----------------------------------------------------------------------|
-   |  1  |  Arduino board      | Mechanical/electrical| To store programs                                           |
+   |  1  | *  Arduino board      | Mechanical/electrical| To store programs                                           |
    |  2  |  Resistor           | Electrical | To control the flow of electricity in the circuit                     |                                         
    |  3  |  Capacitor          | Electrical | To allow the motor to start rotating                                  |                               
    |  4  |  Diode              | Electrical | To conduct electric current only one direction                        |                  
