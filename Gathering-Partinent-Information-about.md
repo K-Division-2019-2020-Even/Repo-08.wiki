@@ -1,0 +1,46 @@
+# Land Dwelling Bot
+
+## Need Statement: 
+### Lizards ,snakes,spider which live in arid sandy areas protect themselves from predators by digging themselves in sand .A insects and reptile museum wishes to mimic this action through a robot
+
+## Actual Problem:
+
+### Need for robots that can move within complex material like sand, rubble, and loose debris. 
+
+## Sourses Searched
+
+### instructable.com
+### mechatronics.com
+### youtube
+### wikipzedia
+* ### forum.ardino.cc
+* ### forum.adafruit.com
+* ### engineersgarage.com
+* ### skyfilabs.com
+* ### smarttech.gatech.edu
+
+## Existing Land dwelling Bots
+## SAND SWIMMING lizard bot
+### The basic mechanical design of device is adapted from  lizard robots [25] which consisted of repeated modules (motors) each with a single joint that permit angular excursions in a plane and connected via identical links.  Each module consists of a servomotor attached to an aluminium bracket and is connected to adjacent motors via the brackets. The wire bundle that routes power and control signals to each motor was run atop each module over the length of the device and strain relieved at the last (tail) segment. For convenience and to maintain a reasonable size,  employes 6 standard size servomotors and a dummy segment (the head) with the same weight and form factor as the motor segments for a total of 7 segments .
+
+![](https://i.ytimg.com/vi/9mwJsGbTkOk/hqdefault.jpg)
+
+ ### The robot has a double layer skin, tight ﬁtting thin latex inner layer, and  Lycra spandex outer layer. 
+### Servomotors are powered in parallel from a 7.4 V, 30 A supply. The pulse width based control signal for each motor is generated in LabVIEW using Eqn. 3 as a multiplexed signal, output from a PCI-card (NI-6230), and connected to the clock input of a decade counter (CD4017BC) which functions as a demultiplexer and distributes a control pulse to each motor every 20 ms. 
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStQcYq97eo4jWIyeyfETOlW4w9CcEqQYBRLt8_6Fg5TtRxtu9l&s)
+* 
+##  Land dwellig Snake bot
+### It is made with off-the-shelf parts and is capable of several different modes of locomotion, including slithering, inch worm, sidewinding and rolling. (The rolling configuration involves the snake curling itself into a vertical loop and rolling like a wheel. See the last section in the video above.) The snake contains 12 segments actuated by servo motors and joined with metal brackets. The servos are controlled by an Arduino Mega and powered by a 7.4 volt battery pack. A four button keyfob transmitter provides remote control for the snake. The snake is also capable of autonomous movement. Such a robot can be constructed with many different types of servos and brackets.
+
+
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTodxi_phPiO8z_l0RqVIEFMRHd-D5JJi3ZPxGQCIt00jGNwQgDIg&s)
+
+
+## Simple DIY Project
+
+
+
+
+ 
