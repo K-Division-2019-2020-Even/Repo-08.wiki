@@ -15,3 +15,11 @@
 |8.|What should be the maximum cost of the bot?|Rs.4000|Constraint|
 |9.|What should be the minimum distance that bot should move?|20 cm|Constraint|
 |10.|Do you want the bot to be user friendly?|Yes, the bot should be user friendly.|Objective|
+
+## 1.2 Basic survey and requirements
+|Sl.no|Observation from surveys|Requirements|
+|-----|------------------------|------------|
+|1.|Weight of machine|Maximum of 2 kg|
+|2.|Cost|Machine should be built with maximum budget of 4000 rupees|
+|3.|Minimum depth to be dug|3-4 cms|
+|4.|Materials to be used| Materials used to build, must be durable, low cost and light weight|
