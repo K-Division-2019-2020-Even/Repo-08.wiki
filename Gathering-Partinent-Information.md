@@ -45,15 +45,17 @@
 ![](https://github.com/K-Division-2019-2020-Even/Repo-08/commit/046c2e62a8d64f1445d2b5e657deafbd9d45f84a)
 
 
- #  Basic materials require for building a robot are as follows: 
+ ##  Basic materials required for building a robot are as follows: 
    |SI.NO|    COMPONENT USED   |  CATEGORY  |                                  WORKING                              |
    |-----|---------------------|------------|-----------------------------------------------------------------------|
-   |  1  |  Resistor           | Electrical | To control the flow of electricity in the circuit                     |                                         
-   |  2  |  Capacitor          | Electrical | To allow the motor to start rotating                                  |                               
-   |  3  |  Diode              | Electrical | To conduct electric current only one direction                        |                  
-   |  6  |  integrated circuits| Electrical | To the fabrication of various electrical and electronic components    |
-   |  7  |  Potentiometer      | mechanical | To measure the position of a shaft                                    |
-   |  8  |  Switch             | Electrical | To connect or break an electrical circuit                             |
-   |  9  |  Actuators          | Electrical | To produce either rotational or linear motion                         |
-   |  10 |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
-
+   |  1  |  Arduino board      | Mechanical/electrical| To store programs                                           |
+   |  2  |  Resistor           | Electrical | To control the flow of electricity in the circuit                     |                                         
+   |  3  |  Capacitor          | Electrical | To allow the motor to start rotating                                  |                               
+   |  4  |  Diode              | Electrical | To conduct electric current only one direction                        |                  
+   |  5  |  integrated circuits| Electrical | To the fabrication of various electrical and electronic components    |
+   |  6  |  Potentiometer      | Mechanical | To measure the position of a shaft                                    |
+   |  7  |  Battery            | Electrical | To supply charge                                                      |           
+   |  8  |  Actuators          | Electrical | To produce either rotational or linear motion                         |
+   |  9  |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
+   |  10 |  Metal sheets       | Mechanical | To cover or to give shape to the bot                                  |
+   |  11 |  Connecting cables  | Electrical | To connect components                                                 |
