@@ -57,4 +57,6 @@ Design a semi-automatic land dwelling bot which capable of dwelling in sand and 
 |4.|It should detect the objects.|
 
 ### _Problem definition version 1.3_:-
-Design a semi-automatic land dwelling bot which can dwell in the sand, move in the sand and it should detect the objects. The bot should be capable of hiding itself in sand by digging in. 
+Design a semi-automatic land dwelling bot which is able to dwell in the sand and  should be portable and user friendly.
+Machine should be capable of dwelling in sand and can detect the objects within 15cms. The cost of bot should not exceed 4000 rupees and should be portable and user friendly. Machine should have a minimum battery backup of 3 hours.
+semi-automatic land dwelling bot which can dwell in the sand, move in the sand and it should detect the objects. The bot should be capable of hiding itself in sand by digging in. 
