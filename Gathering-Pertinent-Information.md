@@ -200,7 +200,20 @@ Software Specifications
 
 
 ### Some of the information which can  be helpful for our project are:
-1.
+1.Quadruped Robot using Arduino | Spider Robot
+ It is a four-legged walking robot which is a bionic replica of spider (Arachnid species) that uses their legs for movement and can perform some tasks either by human interaction or by its own.
+
+The main purpose of moving to legged robots is that they can handle irregular terrain with ease when compared with wheeled robots. It can be done by implementing crawl gait (pattern of movement) in which one leg will be in air and remaining three legs should be in contact with the ground while moving.
+
+The crawl gait (which is also known as quadruped gait) can be converted into a program and embedded into microcontroller which instructs servo motor to move in desired positions.
+
+
+
+![](https://i.ytimg.com/vi/LB8VLnVpoPY/maxresdefault.jpg)
+
+
+2.
+
 
 ## BIBLIOGRAPHY
 
