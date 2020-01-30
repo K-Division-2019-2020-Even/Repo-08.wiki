@@ -130,10 +130,10 @@ Branyan, Callie, et al. "Soft Snake Robots: Mechanical Design and Geometric Gait
    |  2  |  Resistor           | Electrical | To control the flow of electricity in the circuit                     |                                         
    |  4  |  integrated circuits| Electrical | To the fabrication of various electrical and electronic components    |
    |  5  |  Battery            | Electrical | To supply charge                                                      |           
-   |  6  |  Actuators          | Electrical | To produce either rotational or linear motion                         |
+   |  6  | stepper motor       |Electrical  | To convert electrical pulse in a defined angular movement             |
    |  7  |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
-   |  8 |  Metal or foam sheets| Mechanical | To cover or to give shape to the bot                                  |
-   |  9 |  Connecting cables  | Electrical | To connect components                                                 |
+   |  8  |  Metal or foam sheets| Mechanical | To cover or to give shape to the bot                                 |
+   |  9  |  Connecting cables  | Electrical | To connect components                                                 |
 
 ## Direct solutions: 
 
