@@ -12,21 +12,6 @@ Land dwelling species  is typically applied for species that live primarily on t
 
 Need for robots that can move within complex material like sand, rubble, and loose debris. 
 
-## Sourses Searched
-
-*  instructable.com
-*  mechatronics.com
-*  youtube
-*  wikipzedia
-*  forum.arduino.cc
-*  forum.adafruit.com
-*  engineersgarage.com
-*  skyfilabs.com
-*  smarttech.gatech.edu
-*  sanfoundry.com
-*  forum.ardunio.cc
-*  https://www.books.google.co.in
-
 
 ## Existing Land dwelling Bots
 
@@ -122,20 +107,33 @@ Branyan, Callie, et al. "Soft Snake Robots: Mechanical Design and Geometric Gait
 13. https://youtu.be/nBy2W23qlAM
 
 
+## Sourses Searched
+
+*  instructable.com
+*  mechatronics.com
+*  youtube
+*  wikipzedia
+*  forum.arduino.cc
+*  forum.adafruit.com
+*  engineersgarage.com
+*  skyfilabs.com
+*  smarttech.gatech.edu
+*  sanfoundry.com
+*  forum.ardunio.cc
+*  https://www.books.google.co.in
+
 
  ##  Basic materials required for building a robot are as follows: 
    |SI.NO|    COMPONENT USED   |  CATEGORY  |                                  WORKING                              |
    |-----|---------------------|------------|-----------------------------------------------------------------------|
    |  1  |   Arduino board     | Mechanical/electrical| To store programs                                           |
    |  2  |  Resistor           | Electrical | To control the flow of electricity in the circuit                     |                                         
-   |  3  |  Capacitor          | Electrical | To allow the motor to start rotating                                  |                               
-   |  4  |  Diode              | Electrical | To conduct electric current only one direction                        |                  
-   |  5  |  integrated circuits| Electrical | To the fabrication of various electrical and electronic components    |
-   |  6  |  Battery            | Electrical | To supply charge                                                      |           
-   |  7  |  Actuators          | Electrical | To produce either rotational or linear motion                         |
-   |  8  |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
-   |  9 |  Metal or foam sheets| Mechanical | To cover or to give shape to the bot                                  |
-   |  10 |  Connecting cables  | Electrical | To connect components                                                 |
+   |  4  |  integrated circuits| Electrical | To the fabrication of various electrical and electronic components    |
+   |  5  |  Battery            | Electrical | To supply charge                                                      |           
+   |  6  |  Actuators          | Electrical | To produce either rotational or linear motion                         |
+   |  7  |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
+   |  8 |  Metal or foam sheets| Mechanical | To cover or to give shape to the bot                                  |
+   |  9 |  Connecting cables  | Electrical | To connect components                                                 |
 
 ## Direct solutions: 
 
