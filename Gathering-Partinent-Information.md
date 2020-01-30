@@ -1,4 +1,9 @@
 # Land Dwelling Bot
+## Introduction:
+Robotics is an interdisciplinary branch of engineering and science that includes mechanical engineering, electronic engineering, information engineering, computer science, and others. Robotics deals with the design, construction, operation, and use of robots, as well as computer systems for their control,and information processing.
+
+Land dwelling species  is typically applied for species that live primarily on the ground, in contrast to arboreal species, which live primarily in tree which protect themselves from enemies by digging in the land.
+
 
 ## Need Statement: 
  Lizards ,snakes,spider which live in arid sandy areas protect themselves from predators by digging themselves in sand .A insects and reptile museum wishes to mimic this action through a robot
