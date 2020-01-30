@@ -268,16 +268,16 @@ The snake design provides a small diameter and the ability to move in almost any
 
 
 ## Cost estimated
-|SI.NO|    COMPONENT USED   |          cost            |
-   |-----|---------------------|---------------------|
-   |  1  |   Arduino kit       |                     |                     
-   |  2  |  Resistor           |                     |                                            
-   |  3  |  Battery            |                     |                                        
-   |  4  | stepper motor       |                     |
-   |  5  |  sensors            |                     |                                                |                                                                               
-   |  6  | servo motors        |                     |
-   |  7  | DC motors           |                     |
-
+   |SI.NO|    COMPONENT USED   |      cost       |
+   |-----|---------------------|-----------------|
+   |  1  |  Arduino kit        |      2000       |                     
+   |  2  |  Resistor           |      100        |                                            
+   |  3  |  Battery            |      600        |                                        
+   |  4  |  Stepper motor      |      150        |
+   |  5  |  Sensors            |      180        |                                                                                                                            
+   |  6  |  Servo motors       |      200        |
+   |  7  |  DC motors          |      500        |
+   |  8  |  Backup money       |      250        |
 
 
 
