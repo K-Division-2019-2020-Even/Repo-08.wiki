@@ -134,6 +134,9 @@ Branyan, Callie, et al. "Soft Snake Robots: Mechanical Design and Geometric Gait
    |  7  |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
    |  8  |  Metal or foam sheets| Mechanical | To cover or to give shape to the bot                                 |
    |  9  |  Connecting cables  | Electrical | To connect components                                                 |
+   |10   | servo motors        |Electrical | To activate the movements, giving the arm to its precise angle   |
+   | 11   | DC motors           |Electrical  | To quick starting and stopping, reversing, variable speed with voltage input|
+
 
 ## Direct solutions: 
 
@@ -264,8 +267,16 @@ The snake design provides a small diameter and the ability to move in almost any
 
 
 
-
-
+## Cost estimated
+|SI.NO|    COMPONENT USED   |          cost            |
+   |-----|---------------------|---------------------|
+   |  1  |   Arduino kit       |                     |                     
+   |  2  |  Resistor           |                     |                                            
+   |  3  |  Battery            |                     |                                        
+   |  4  | stepper motor       |                     |
+   |  5  |  sensors            |                     |                                                |                                                                               
+   |  6  | servo motors        |                     |
+   |  7  | DC motors           |                     |
 
 
 
