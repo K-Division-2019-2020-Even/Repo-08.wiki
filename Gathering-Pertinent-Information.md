@@ -27,6 +27,7 @@ Need for robots that can move within complex material like sand, rubble, and loo
 *  forum.ardunio.cc
 *  https://www.books.google.co.in
 
+
 ## Existing Land dwelling Bots
 
 ## Sand dwilling lizard bot:
@@ -41,6 +42,13 @@ Servomotors are powered in parallel from a 7.4 V, 30 A supply. The pulse width b
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStQcYq97eo4jWIyeyfETOlW4w9CcEqQYBRLt8_6Fg5TtRxtu9l&s)
 * 
+
+![](https://lh4.googleusercontent.com/proxy/MLUqmbVp7-naRljltUJJnn3q_yJ63EvldY4ZOsJipZOu9_MZ162ir1Gar2bkCFbY3MKSQF9qEpwD2Qcajp_LcqXLoIJHq6ZZNmGnaEqt9g)
+
+
+Since the robot operates in a granular medium it is critical to encase it in a material that prevents particles from getting between the motor segments but allows the device to easily undulate. After testing several materials we found that a 2layer encasement consisting of an outer Lycra spandex sleeve with a single seam (located at the top of the device) enclosing an inner thin latex sleeve that ﬁt tautly around the motors was satisfactory
+
+
 ##  Land dwelling Snake bot:
   Land dwelling Snake bot made with off-the-shelf parts and is capable of several different modes of locomotion, including slithering, inch worm, sidewinding and rolling. (The rolling configuration involves the snake curling itself into a vertical loop and rolling like a wheel. See the last section in the video above.) The snake contains 12 segments actuated by servo motors and joined with metal brackets. The servos are controlled by an Arduino Mega and powered by a 7.4 volt battery pack. A four button keyfob transmitter provides remote control for the snake. The snake is also capable of autonomous movement. Such a robot can be constructed with many different types of servos and brackets.
 
@@ -99,10 +107,10 @@ Branyan, Callie, et al. "Soft Snake Robots: Mechanical Design and Geometric Gait
 
 
 ## We have gone through some of these following DIY projects:
-1. [Salamandra Robotica | Walking and swimming bot](https://youtu.be/g9Y21XuyMbM)
+1. https://youtu.be/SI8x9_W1VkQ
 2. [Crawling robot](https://youtu.be/DV6JgivU8ko)
 3. [Snake robot](https://youtu.be/hxZRSa8SFp0)
-4. [Sand swimming robot](https://youtu.be/9mwJsGbTkOk)
+4. https://youtu.be/plpKcYmLBg0
 5. [Simple Snake robot ](https://youtu.be/20GU1Dcpep4)
 6. [Rabbit robot](https://youtu.be/EV-cwdDG6JI)
 7. [Spider robot](https://youtu.be/JmY_vc1SFKQ)
@@ -111,7 +119,7 @@ Branyan, Callie, et al. "Soft Snake Robots: Mechanical Design and Geometric Gait
 10. https://youtu.be/U1WzXQmFe34
 11. https://youtu.be/EwU5JJbZRaI
 12. https://youtu.be/kogh-tSYt6M
-
+13. https://youtu.be/nBy2W23qlAM
 
 
 
@@ -199,8 +207,9 @@ Software Specifications
 
 
 
-### Some of the information which can  be helpful for our project are:
-1.Quadruped Robot using Arduino | Spider Robot
+## Some of the information which can  be helpful for our project are:
+### 1.Quadruped Robot using Arduino | Spider Robot
+
  It is a four-legged walking robot which is a bionic replica of spider (Arachnid species) that uses their legs for movement and can perform some tasks either by human interaction or by its own.
 
 The main purpose of moving to legged robots is that they can handle irregular terrain with ease when compared with wheeled robots. It can be done by implementing crawl gait (pattern of movement) in which one leg will be in air and remaining three legs should be in contact with the ground while moving.
@@ -212,7 +221,55 @@ The crawl gait (which is also known as quadruped gait) can be converted into a p
 ![](https://i.ytimg.com/vi/LB8VLnVpoPY/maxresdefault.jpg)
 
 
-2.
+## 2.Beach cleaning robot
+
+Large beach cleaning machines have been widely used for cleaning beaches before the beginning of the tourist season , However, these machines are not always available in the season itself because of cost limitations and safety concerns, resulting in most of the refuse collection being performed by volunteer groups, or the beach being otherwise left unattended. To address this problem, small beach cleaning robots have been developed . However, most of these robots are remote controlled and require a human operator. In this paper, we discuss the development of an autonomous beach cleaning robot named “Hirottaro,” which is suitable for use on crowded beaches.
+
+
+
+![](https://static.bangkokpost.com/media/content/dcx/2017/12/21/2586170.jpg)
+
+
+## 3. Mining Robots 
+Mining robots can vary from robots that assist in excavation, to robotic devices with camera systems that detect gases and other materials. Most importantly, mining robots can be used to keep humans out of harm's way. This is essential when scanning abandoned mines and other mining grounds that are not safe for people. We have built many reliable mining robots and are capable of developing a solution for most mining needs.
+
+
+
+
+![](https://www.nasa.gov/sites/default/files/styles/full_width/public/thumbnails/image/rmc_mississippistate.jpg?itok=3vIfkhsy)
+
+
+### 4. Simple walking Bot
+
+This instructable will be about making a humanoid walking robot that uses Arduino and can walk, jump and do some dances. The thing that is different in this robot compared to other humanoid robots is that while others use several high torque (expensive) servos, this robot only uses 2 (micro) servos per leg. This makes the robot easy to create, code and also cheap to make. This robot can be made as a beginners robot to introduce yourself to the field of robotics. Let's get into making the robot!!
+
+
+
+
+![](https://cdn.instructables.com/FUF/8CWC/J16PIKN8/FUF8CWCJ16PIKN8.LARGE.jpg?auto=webp&frame=1&crop=3:2&width=400&height=1024&fit=bounds)
+
+
+
+
+
+
+### 5.Snake Robot 
+
+The snake design provides a small diameter and the ability to move in almost any direction, which makes the robot ideal for accessing tight spaces, though the team was unable to locate any survivors.
+
+
+
+
+
+![](https://cdn.theatlantic.com/static/mt/assets/science/Screen%20Shot%202012-09-28%20at%204.13.02%20PM.png)
+
+
+
+
+
+
+
+
 
 
 ## BIBLIOGRAPHY
