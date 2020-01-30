@@ -55,6 +55,47 @@ Servomotors are powered in parallel from a 7.4 V, 30 A supply. The pulse width b
 ![](https://github.com/K-Division-2019-2020-Even/Repo-08/commit/046c2e62a8d64f1445d2b5e657deafbd9d45f84a)
 
 
+* 1 Arduino Mega (with optional sensor shield)
+* 1 Four Button Remote Control Keyfob and corresponding Momentary M4 Receiver
+* 12 servos
+* 12 servo C-brackets
+* 12 servo side brackets
+* 4 long servo C-brackets
+* 1 Lithium Ion Battery
+* 12 Lego wheels
+* 1 continuous rotation servo
+* 1 IR distance sensor and mount
+* 1 micro servo and mount
+* Several sensor cables and connectors
+* 1 large wheel
+* 1 5AA battery holder with barrel plug
+* Various nuts, bolts, wire clips, and velcro straps
+
+## sand swimming snake robot 2:
+
+Soft structures are ubiquitous throughout nature and are used by animals to move effectively in their natural environments. These soft structures allow the animals to adapt to unpredictable environments without the need for large brains or complex control loops. Specifically, limbless organisms, despite their seemingly limited morphology, have immense adaptable and flexible capabilities in navigating a wide variety of environments. Soft robotics is a rapidly growing field incorporating the advantages in flexibility and robustness of soft structures utilized by nature into robot design. Current, rigid, state-of-the-art robots are designed to be stiff to enact fast, precise control tasks. When used in well-known, fully defined environments, these robots are effective in completing their prerequisite tasks. However, this is contrary to the environments and tasks in which robots would be most useful. This project focuses on the design of a soft snake robot that uses bioinspired morphology and locomotion to navigate unstructured environments.
+
+
+
+![](https://i.ytimg.com/vi/hxZRSa8SFp0/hqdefault.jpg)
+
+
+
+​The current design of the soft snake robot consists of two fiber-reinforced, bidirectional bending actuators connected in series. Each actuator contains two pneumatic chambers. To promote bending along the length of the actuator, a layer of inextensible material is embedded between the two chambers. The actuators are fiber-reinforced with common sewing thread wrapped in a double helical pattern to prevent radial expansion and promote elongation. When a chamber is inflated, the actuator wants to extend, and because of the strain-limiting layer produced by the inextensible material, it bends. The cross sectional geometry of each actuator is elliptical as that mimics the general cross section of a biological snake. It also prevents rolling, which would occur with a circular cross section. The general design of fiber-reinforced actuators is well documented on the Soft Robotics Toolkit (softroboticstoolkit.com) as well as many other actuators.
+
+### Specifications
+The robots is 200mm long with an elliptical cross section that has a 15mm semi-major axis and a 10mm semi-minor axis
+The robot weighs 70 g
+The maximum velocity currently achieved is 22 mm/s or 0.011 body-lengths/s performed across a hard, flat surface
+Related Publications
+Branyan, Callie, et al. "Soft Snake Robots: Mechanical Design and Geometric Gait Implementation." Robotics and Biomimetics (ROBIO), 2017 IEEE International Conference on. IEEE, 2017.
+
+
+### https://youtu.be/hxZRSa8SFp0
+
+
+
+	
 
 
 ## We have gone through some of these following DIY projects:
@@ -66,6 +107,13 @@ Servomotors are powered in parallel from a 7.4 V, 30 A supply. The pulse width b
 6. [Rabbit robot](https://youtu.be/EV-cwdDG6JI)
 7. [Spider robot](https://youtu.be/JmY_vc1SFKQ)
 8. [Snake robot](https://youtu.be/9Wf8_pOIDfQ)
+9. https://youtu.be/UC-CfQxdCn8
+10. https://youtu.be/U1WzXQmFe34
+11. https://youtu.be/EwU5JJbZRaI
+12. https://youtu.be/kogh-tSYt6M
+
+
+
 
  ##  Basic materials required for building a robot are as follows: 
    |SI.NO|    COMPONENT USED   |  CATEGORY  |                                  WORKING                              |
@@ -75,14 +123,71 @@ Servomotors are powered in parallel from a 7.4 V, 30 A supply. The pulse width b
    |  3  |  Capacitor          | Electrical | To allow the motor to start rotating                                  |                               
    |  4  |  Diode              | Electrical | To conduct electric current only one direction                        |                  
    |  5  |  integrated circuits| Electrical | To the fabrication of various electrical and electronic components    |
-   |  6  |  Potentiometer      | Mechanical | To measure the position of a shaft                                    |
-   |  7  |  Battery            | Electrical | To supply charge                                                      |           
-   |  8  |  Actuators          | Electrical | To produce either rotational or linear motion                         |
-   |  9  |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
-   |  10 |  Metal or foam sheets| Mechanical | To cover or to give shape to the bot                                  |
-   |  11 |  Connecting cables  | Electrical | To connect components                                                 |
+   |  6  |  Battery            | Electrical | To supply charge                                                      |           
+   |  7  |  Actuators          | Electrical | To produce either rotational or linear motion                         |
+   |  8  |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
+   |  9 |  Metal or foam sheets| Mechanical | To cover or to give shape to the bot                                  |
+   |  10 |  Connecting cables  | Electrical | To connect components                                                 |
 
 ## Direct solutions: 
+
+## Salamandra Robotica
+Using the salamander as an animal model,three fundamental issues related to vertebrate locomotion are observed: (i) the modifications undergone by the spinal locomotor circuits during the evolutionary transition from aquatic to terrestrial locomotion, (ii) the mechanisms necessary for coordination of limb and axial movements, and (iii) the mechanisms that underlie gait transitions induced by simple electrical stimulation of the brain stem. We address these questions with the help of a numerical model of the salamander’s spinal cord that we implement and test on a novel salamander-like robot capable of swimming and walking. Consequently, this study is also a demonstration of how robots can be used to test biological models, and in return, how biology can help designing robot locomotion controllers.   
+
+
+
+![](https://www.epfl.ch/labs/biorob/wp-content/uploads/2019/02/medium_fig1a.jpg)
+
+
+The model simulates the central pattern generator (CPG, i.e. a circuit capable of producing coordinated patterns of rhythmic neural activity) underlying locomotion in the spinal cord. It is implemented as a system of coupled nonlinear oscillators and runs on a microcontroller on board of the amphibious robot. To the best of our knowledge it is the first robot that combines the three modes of locomotion — swimming, serpentine crawling and walking — in a single robot. Simple drive signals are sent wirelessly from a laptop to the robot to modulate locomotion, similarly to how upper centers in the brain send simple signals to the spinal cord for initiating and modulating locomotion. The purpose of the robot is three-fold: (i) to show that our CPG model can generate forward motion with variable speed and heading (i.e., aspects that need a “body” for validation and cannot be studied at a neuronal level alone), (ii) to qualitatively compare the gaits generated to those of the real salamander, and (iii) to show that the concept of CPGs can lead to robust locomotion control for robots with multiple articulated joints.
+
+
+https://youtu.be/g9Y21XuyMbM
+
+
+
+![](https://www.epfl.ch/labs/biorob/wp-content/uploads/2019/02/IMG_8632.jpg)
+
+
+
+
+
+## Snake bot
+
+Arduino based Snake Robot Controlled using Android
+
+The snake contains twelve segments motivated by servo motors and joined with metal brackets. The servos are controlled by an Arduino Mega and powered by a 7.4-volt battery pack. The snake can be controlled by an android app using Bluetooth. The snake is also capable of autonomous movement. Such a robot can be constructed with many different types of servos and brackets. Each of the 12 segments consists of a servo motor, a C-bracket, a side bracket, a wire clip and a set of Lego wheels. Two screw holes got to be drilled into the Lego wheel axle to permit it to be connected to the C-bracket. After all, 12 segments are connected, head and tail sections need to be added in order to accommodate the Arduino and batteries. To make them a side bracket and two long C-brackets connected. The Arduino and therefore the 5AA battery holder that powers it into the tail section of the snake. The servos are powered by a separate supply, the 7.4-volt battery pack, which went into the head of the snake. On the receiver, the bottom pin is connected to the Arduino ground. The voltage pin is connected to a 5-volt pin from the Arduino.
+
+
+Hardware Specifications 
+
+ 
+•	Arduino mega
+•	IR Sensor
+•	Servo Motors
+•	Bluetooth module
+•	Camera
+•	Cables and Connectors
+•	PCB and Breadboards
+•	Push Buttons
+•	Switch
+•	IC
+
+Software Specifications
+
+1.	Arduino Compiler
+2.	Programming Language: C
+•	
+
+
+
+
+
+
+
+
+
+
 ## Arduino Bio mimicing bot that mimics the land-dwelling fish,mudcrawler  
 
 ![](https://i.ytimg.com/vi/xHojMaarn2Q/hqdefault.jpg)
@@ -90,7 +195,13 @@ Servomotors are powered in parallel from a 7.4 V, 30 A supply. The pulse width b
 
 ### https://youtu.be/xHojMaarn2Q
 
-## TOTAL COST IS ABOUT  5000 RUPEES
+
+
+
+
+### Some of the information which can  be helpful for our project are:
+1.
+
 ## BIBLIOGRAPHY
 
 1.Yoky Matsuoka,Hugh Durran-Whyte,Jose Neira(2011),physics approaches to natural locomotion:Every robot is an experiment,school of Physics,Georgia Institute of technology,Atlanta,GA,United States.
