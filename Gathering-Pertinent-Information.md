@@ -273,15 +273,15 @@ The snake design provides a small diameter and the ability to move in almost any
    |  1  |  Arduino kit        |      2000       |                     
    |  2  |  Resistor           |      150        |                                            
    |  3  |  Battery            |      200        |                                        
-   |  4  |  Stepper motors     |      200        |
+   |  4  |  Stepper motors     |      400        |
    |  5  |  Sensors            |      180        |                                                                                                                            
-   |  6  |  Servo motors       |      200        |
-   |  7  |  DC motors          |      500        |
+   |  6  |  Servo motors       |      300        |
+   |  7  |  DC motors          |      400        |
    |  8  |  Backup money       |      1000       |
-   |     |  Total              |      4,430      |
+   |     |  Total              |      4,630      |
 
 
-## Toatal cost is about  4,430 rupees
+## Toatal cost is about  4,630 rupees
 
 
 ## BIBLIOGRAPHY
@@ -299,3 +299,7 @@ The snake design provides a small diameter and the ability to move in almost any
 6.Nicholas Roy,Paul Newman and Siddartha srinivas ,Robotics :Scienceand system 8,page no:345 
 
 https://www.books.google.co.in
+
+7. Callie Branyan1,*, Chloe Fleming ¨ 1,*, Jacquelin Remaley1, Ammar Kothari1,Kagan Tumer1, Ross L. Hatton1, and Yigit Meng ˘ uc¸¨ 1, 1Robotics Program, School of Mechanical, Industrial, and Manufacturing Engineering, Oregon State University *Equally contributing co-authors
+†yigit.menguc@oregonstate.edu,
+Soft Snake Robots: Mechanical Design and Geometric Gait Implementation
