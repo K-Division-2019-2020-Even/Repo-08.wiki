@@ -124,18 +124,18 @@ Branyan, Callie, et al. "Soft Snake Robots: Mechanical Design and Geometric Gait
 
 
  ##  Basic materials required for building a robot are as follows: 
-   |SI.NO|    COMPONENT USED   |  CATEGORY  |                                  WORKING                              |
+   |SI.NO|    COMPONENT USED   |  CATEGORY  |                               WORKING                                 |
    |-----|---------------------|------------|-----------------------------------------------------------------------|
-   |  1  |   Arduino board     | Mechanical/electrical| To store programs                                           |
+   |  1  |  Arduino board      | Mechanical/electrical| To store programs                                           |
    |  2  |  Resistor           | Electrical | To control the flow of electricity in the circuit                     |                                         
-   |  4  |  integrated circuits| Electrical | To the fabrication of various electrical and electronic components    |
+   |  4  |  Integrated circuits| Electrical | To the fabrication of various electrical and electronic components    |
    |  5  |  Battery            | Electrical | To supply charge                                                      |           
-   |  6  | stepper motor       |Electrical  | To convert electrical pulse in a defined angular movement             |
-   |  7  |  sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
-   |  8  |  Metal or foam sheets| Mechanical | To cover or to give shape to the bot                                 |
+   |  6  |  Stepper motor      | Electrical | To convert electrical pulse in a defined angular movement             |
+   |  7  |  Sensors            | Electrical | To detects and responds to some type of input from the physical environment|                                                                     
+   |  8  |  Metal or foam sheets| Mechanical| To cover or to give shape to the bot                                  |
    |  9  |  Connecting cables  | Electrical | To connect components                                                 |
-   |10   | servo motors        |Electrical | To activate the movements, giving the arm to its precise angle   |
-   | 11   | DC motors           |Electrical  | To quick starting and stopping, reversing, variable speed with voltage input|
+   |10   |  Servo motors       |Electrical  | To activate the movements, giving the arm to its precise angle        |
+   | 11  |  DC motors          |Electrical  | To quick starting and stopping, reversing, variable speed with voltage input|
 
 
 ## Direct solutions: 
