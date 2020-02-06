@@ -268,17 +268,17 @@ The snake design provides a small diameter and the ability to move in almost any
 
 
 ## Cost estimated
-   |SI.NO|    COMPONENT USED   |      cost       |
-   |-----|---------------------|-----------------|
-   |  1  |  Arduino kit        |      2000       |                     
-   |  2  |  Resistor           |      150        |                                            
-   |  3  |  Battery            |      200        |                                        
-   |  4  |  Stepper motors     |      400        |
-   |  5  |  Sensors            |      180        |                                                                                                                            
-   |  6  |  Servo motors       |      300        |
-   |  7  |  DC motors          |      400        |
-   |  8  |  Backup money       |      1000       |
-   |     |  Total              |      4,630      |
+   |SI.NO|    COMPONENT USED   |      cost          |
+   |-----|---------------------|--------------------|
+   |  1  |  Arduino kit        |     Rs. 2,000      |                     
+   |  2  |  Resistor           |     Rs. 150        |                                            
+   |  3  |  Battery            |     Rs. 200        |                                        
+   |  4  |  Stepper motors     |     Rs. 400        |
+   |  5  |  Sensors            |     Rs. 180        |                                                                                                                            
+   |  6  |  Servo motors       |     Rs. 300        |
+   |  7  |  DC motors          |     Rs. 400        |
+   |  8  |  Backup money       |     Rs. 1000       |
+   |     |  Total              |     Rs. 4,630      |
 
 
 ## Toatal cost is about  4,630 rupees
