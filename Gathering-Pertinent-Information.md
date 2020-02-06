@@ -281,7 +281,7 @@ The snake design provides a small diameter and the ability to move in almost any
    |     |  Total              |     Rs. 4,630      |
 
 
-## Toatal cost is about  4,630 rupees
+## Toatal cost is about Rs.4,630 /-
 
 
 ## BIBLIOGRAPHY
