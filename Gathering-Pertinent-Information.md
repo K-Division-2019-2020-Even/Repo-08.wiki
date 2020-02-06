@@ -1,4 +1,4 @@
-# Land Dwelling Bot
+# Land Dwelling Robot
 ## Introduction:
 Robotics is an interdisciplinary branch of engineering and science that includes mechanical engineering, electronic engineering, information engineering, computer science, and others. Robotics deals with the design, construction, operation, and use of robots, as well as computer systems for their control,and information processing.
 
@@ -277,7 +277,7 @@ The snake design provides a small diameter and the ability to move in almost any
    |  5  |  Sensors            |     Rs. 180        |                                                                                                                            
    |  6  |  Servo motors       |     Rs. 300        |
    |  7  |  DC motors          |     Rs. 400        |
-   |  8  |  Backup money       |     Rs. 1000       |
+   |  8  |  Backup money       |     Rs. 1,000       |
    |     |  Total              |     Rs. 4,630      |
 
 
