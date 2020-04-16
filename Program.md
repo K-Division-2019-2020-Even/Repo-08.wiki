@@ -1,6 +1,6 @@
-## 1. Mobility unit
+# 1. Mobility unit
 
-## 3D Model of the subsystem 1 - Seema Ager
+## a. 3D Model of the subsystem 1 - Seema Ager
 ### Click the link given below
 
 
@@ -19,10 +19,39 @@
 
 
 
-## Flowchart of the Subsystem 1 - Seema Ager
+## b.  Flowchart of the Subsystem 1 - Seema Ager
 
 
 
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/FLOWCHART%202.JPG?raw=true)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## c. Circuit diagram for subsystem 1 - Manoj M
+
+
+
+
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/Mobility.png?raw=true)
 
