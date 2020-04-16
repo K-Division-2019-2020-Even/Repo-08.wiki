@@ -12,3 +12,6 @@
 
 ### Right flipper
 [Right flipper](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flipper%20right.zip)
+
+### Left flipper
+[Left flipper](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flipper%20left.zip)
