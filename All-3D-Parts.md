@@ -11,3 +11,4 @@
 [Clip](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/C%20clip.zip)
 
 ### Right flipper
+[Right flipper](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flipper%20right.zip)
