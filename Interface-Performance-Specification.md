@@ -1,6 +1,6 @@
 
 
-## The Land dwelling System basically known as Flipper bot consists of 2 main subsystems ,which are as follows:
+### The Land dwelling System basically known as Flipper bot consists of 2 main subsystems ,which are as follows:
 ### 1.Mobility unit.
 
 
