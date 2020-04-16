@@ -6,3 +6,8 @@
 
 ### Box
 [Box](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/hollow%20box.zip)
+
+### Clip
+[Clip](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/C%20clip.zip)
+
+### Right flipper
