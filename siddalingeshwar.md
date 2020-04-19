@@ -1,7 +1,7 @@
 # Siddalingeshwar 
 # 1169
 
-## Bill of material for subsystem 1
+## Bill of material for subsystem 1(Mobility unit)
 |S.NO|Part Name|Materials with which the part is made up of|Specification of the parts|Quantity required|Fabrication|
 |----|---------|--------------------------------------------|-------------------------|-----------------|-----------|
 |1.|Micro controller|Ardunio Mega|AT2560|1|-|
@@ -47,7 +47,7 @@
 
 
 
-##  Flowchart for subsystem 2 
+##  Flowchart for subsystem 2 (sensing unit)
 ![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flow%20chart.jpeg)
 
 
