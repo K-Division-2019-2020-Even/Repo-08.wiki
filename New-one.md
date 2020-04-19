@@ -58,7 +58,7 @@
 
 
 
-## i. Ardunio Program  for subsystem 2 -
+##  Ardunio Program  for subsystem 2 -
 
 
 
@@ -308,10 +308,11 @@ Serial.println("No obstacle");
 
 
 
+# Manoj M
+# 1145
 
 
-
-## c. Circuit diagram for subsystem 1 - Manoj M
+##  Circuit diagram for subsystem 1 - Manoj M
 
 
 
@@ -336,7 +337,7 @@ Serial.println("No obstacle");
 
 
 
-## d. Aurdino code for subsystem 1 - Manoj M
+##  Aurdino code for subsystem 1 - Manoj M
 
 #include <Servo.h>
 
@@ -424,7 +425,7 @@ void loop()
 
 
 
-## 6. Over all circuit diagram - Manoj M
+##  Over all circuit diagram - Manoj M
 
 
 
@@ -443,11 +444,12 @@ void loop()
 
 
 
+# Seema Ager
+# 1105
 
 
 
-
-# 1. Mobility unit
+#  Mobility unit
 
 ## a. 3D Model of the subsystem 1 - Seema Ager
 ### Click the link given below
@@ -468,7 +470,7 @@ void loop()
 
 
 
-## b.  Flowchart of the Subsystem 1 - Seema Ager
+##   Flowchart of the Subsystem 1 - Seema Ager
 
 
 
@@ -607,7 +609,7 @@ Casing
 
 
 
-# 7. Complete aurdino program - Vinod Indi
+#  Complete aurdino program - Vinod Indi
 
 #include <Servo.h>
 
