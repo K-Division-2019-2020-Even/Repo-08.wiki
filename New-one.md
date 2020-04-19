@@ -564,14 +564,25 @@ void loop()
 ##  Flowchart for subsystem 2 (sensing unit)
 ![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flow%20chart.jpeg)
 
+# Vinod Indi
+# 1155
+
+# Casing
+## k. 3D Model for subsystem 3 - Vinod Indi
+### Click the link below
+
+[Casing](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/Casing.zip)       
+
+
+Casing
+##  3D Model for subsystem 3 - Vinod Indi
+### Click the link below
+
+[Casing](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/Casing.zip)       
 
 
 
-
-
-
-
-# 4. The final assembly of 3D Model - Vinod Indi
+#  The final assembly of 3D Model - Vinod Indi
 ### Click the link given bellow
 
 
