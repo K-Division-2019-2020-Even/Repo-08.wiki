@@ -1,5 +1,5 @@
- #  Kavya Hegde
-# 1104
+##  Kavya Hegde
+## 1104
 
 ## Circuit diagram of subsystem 2 (sensing unit)-
 
@@ -58,7 +58,7 @@
 
 
 
-##  Ardunio Program  for subsystem 2 -
+##  Ardunio Program  for subsystem 2 (SENSING UNIT)-
 
 
 
@@ -284,7 +284,7 @@ Serial.println("No obstacle");
 
 
 
-## Bill of material for subsystem 2
+## Bill of material for subsystem 2(SENSING UNIT)
 |S.NO|Part Name|Materials with which the part is made up of|Specification of the parts|Quantity required|Fabrication|
 |----|---------|--------------------------------------------|-------------------------|-----------------|-----------|
 |1| Sensor|     -|Ultrasonic sensor|1|-|
@@ -308,11 +308,11 @@ Serial.println("No obstacle");
 
 
 
-# Manoj M
-# 1145
+## Manoj M
+## 1145
 
 
-##  Circuit diagram for subsystem 1 - Manoj M
+##  Circuit diagram for subsystem 1 (MOBILITY UNIT)
 
 
 
@@ -337,7 +337,7 @@ Serial.println("No obstacle");
 
 
 
-##  Aurdino code for subsystem 1 - Manoj M
+##  Aurdino code for subsystem 1 
 
 #include <Servo.h>
 
@@ -425,7 +425,7 @@ void loop()
 
 
 
-##  Over all circuit diagram - Manoj M
+##  Over all circuit diagram 
 
 
 
@@ -444,14 +444,14 @@ void loop()
 
 
 
-# Seema Ager
-# 1105
+## Seema Ager
+## 1105
 
 
 
 #  Mobility unit
 
-## a. 3D Model of the subsystem 1 - Seema Ager
+## a. 3D Model of the subsystem 1 
 ### Click the link given below
 
 
@@ -470,7 +470,7 @@ void loop()
 
 
 
-##   Flowchart of the Subsystem 1 - Seema Ager
+##   Flowchart of the Subsystem 1 
 
 
 
@@ -490,7 +490,7 @@ void loop()
 
 
 
-#  Overall flowchart - Seema Ager
+##  Overall flowchart -
 
 
 
@@ -514,8 +514,8 @@ void loop()
 
 
 
-# Siddalingeshwar 
-# 1169
+##  Siddalingeshwar 
+## 1169
 
 ## Bill of material for subsystem 1(Mobility unit)
 |S.NO|Part Name|Materials with which the part is made up of|Specification of the parts|Quantity required|Fabrication|
@@ -566,25 +566,25 @@ void loop()
 ##  Flowchart for subsystem 2 (sensing unit)
 ![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flow%20chart.jpeg)
 
-# Vinod Indi
-# 1155
+## Vinod Indi
+## 1155
 
 # Casing
-## k. 3D Model for subsystem 3 - Vinod Indi
+## k. 3D Model for subsystem 3 
 ### Click the link below
 
 [Casing](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/Casing.zip)       
 
 
-Casing
-##  3D Model for subsystem 3 - Vinod Indi
+## Casing
+##  3D Model for subsystem 3 
 ### Click the link below
 
 [Casing](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/Casing.zip)       
 
 
 
-#  The final assembly of 3D Model - Vinod Indi
+#  The final assembly of 3D Model 
 ### Click the link given bellow
 
 
@@ -609,7 +609,7 @@ Casing
 
 
 
-#  Complete aurdino program - Vinod Indi
+#  Complete aurdino program 
 
 #include <Servo.h>
 
@@ -735,7 +735,7 @@ void loop()
 
 
 
-## BILL OF MATERIALS-vinod Indi
+## BILL OF MATERIALS
 
 |S.NO|Part Name|Materials with which the part is made up of|Specification of the parts|Quantity required|Fabrication|
 |----|---------|--------------------------------------------|-------------------------|-----------------|-----------|
