@@ -577,3 +577,162 @@ void loop()
 
 [Final Model Assembly](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/Robot%20assembly.zip) 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 7. Complete aurdino program - Vinod Indi
+
+#include <Servo.h>
+
+Servo myservo1;  // create servo object to control a servo
+
+Servo myservo2;  // twelve servo objects can be created on most boards
+
+Servo myservo3;
+
+Servo myservo4;
+
+int pos = 0;    // variable to store the servo position
+
+int trigpin=2;  // attach pin D2 of Arduino to Echo pin
+
+int echopin=3;  // attach pin D3 of Arduino to Trigger pin 
+
+long time;    // variable for the time of sound wave travel
+
+int distance; // variable for the distance measurement
+
+void setup() {
+
+  Serial.begin(9600);
+
+  pinMode(trigpin,OUTPUT);   // Sets the trigPin as an OUTPUT
+
+  pinMode(echopin,INPUT);    // Sets the echoPin as an INPUT
+
+  myservo1.attach(4);        // attaches the servo on pin 4,5,6,7 to the servo object
+
+  myservo2.attach(5);
+
+  myservo3.attach(6);
+
+  myservo4.attach(7);
+
+}
+
+void loop() 
+
+{
+
+  digitalWrite(trigpin,HIGH);
+
+  delayMicroseconds(10);            // Sets the trigPin HIGH (ACTIVE) for 10 microseconds
+
+  digitalWrite(trigpin,LOW);
+
+  time = pulseIn(echopin , HIGH);    // Reads the echoPin, returns the sound wave travel time in microseconds
+
+  distance=(time*0.034)/2;            // Calculating the distance
+  
+  if( distance >= 30){              // If distance from the obstacle is greater than 30cm 
+
+    for (pos = 0; pos <= 90; pos++) { // Two servo goes from 0 degrees to 90 degrees
+   
+    // in steps of 1 degree
+    
+    myservo1.write(pos);             // tell servo to go to position in variable 'pos'
+    
+    myservo2.write(pos);
+
+    delay(15);                      // waits 15ms for the servo to reach the position
+
+  }
+
+  for (pos = 0; pos <= 90; pos++) { // Other two also goes from 0 degrees to 90 degrees
+
+    // in steps of 1 degree
+
+    myservo3.write(pos);             // tell servo to go to position in variable 'pos'
+
+    myservo4.write(pos);
+
+    delay(15);                       // waits 15ms for the servo to reach the position
+
+  }
+
+  for (pos = 90; pos >= 0; pos--) { // Two servo goes from 90 degrees to 0 degrees
+
+    myservo1.write(pos);             // tell servo to go to position in variable 'pos'
+
+    myservo2.write(pos);
+
+    delay(15);                       // waits 15ms for the servo to reach the position
+
+  }
+
+   for (pos = 90; pos >= 0; pos--) { // Two servo goes from 90 degrees to 0 degrees
+
+   myservo3.write(pos);             // tell servo to go to position in variable 'pos'
+
+    myservo4.write(pos);
+
+    delay(15);                       // waits 15ms for the servo to reach the position
+
+  }
+
+  }
+
+  
+}
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## BILL OF MATERIALS-vinod Indi
+
+|S.NO|Part Name|Materials with which the part is made up of|Specification of the parts|Quantity required|Fabrication|
+|----|---------|--------------------------------------------|-------------------------|-----------------|-----------|
+|1|Micro controller|Ardunio Mega|AT2560|1|-|
+|2|   Bread Broad  |      -     |   -  |1|-|
+|3| Tower pro MG996 servo Motor|-|180' , 55gm, 4.8-7.2 volts|4|-|
+|4|Flippers|acrylic sheets|9cm * 4cm * 0.3cm|2|laser Cutting|
+|5|Adapter|-|5v|1|-|
+|6| Sensor|     -|Ultrasonic sensor|1|-|
+|7|connecting cables|-|-|20-30|-|
+|8|Body|acrylic sheet|30cm*15cm|1|Bending,laser cutting |
+|9|screws|-|-|25-30|-|
+|10|Nuts|-|-|30-40|-|      
