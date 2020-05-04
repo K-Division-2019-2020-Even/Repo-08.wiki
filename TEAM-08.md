@@ -494,6 +494,71 @@ void loop()
 
 
 
+
+
+
+
+
+
+## Flow chart for Notification Unit
+
+
+
+
+
+
+
+
+
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flowchart%20buzzer.jpj.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ##  Overall flowchart -
 
 
