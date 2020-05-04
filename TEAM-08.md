@@ -512,6 +512,28 @@ void loop()
 
 
 
+## Circuit diagram for Notification unit.
+
+
+
+
+
+
+
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/buzzer.JPG)
+
+
+
+
+
+
+
+
+
+
+
 
 
 ##  Siddalingeshwar 
