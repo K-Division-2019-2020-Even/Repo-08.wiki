@@ -37,4 +37,4 @@
 * Circuit for sensing unit.
 * Bill of material for sensing unit.
 * Bill of material for Notification unit.
-* Function specification .
+* Function specification and interface performance specification.
