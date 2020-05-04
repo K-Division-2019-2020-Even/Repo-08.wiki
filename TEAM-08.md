@@ -292,7 +292,11 @@ Serial.println("No obstacle");
 
 
 
-
+## Bill of material for Notification unit
+|S.NO|Part Name|Materials with which the part is made up of|Specification of the parts|Quantity required|Fabrication|
+|----|---------|--------------------------------------------|-------------------------|-----------------|-----------|
+|1.|  Buzzer|   - |  - |  1| |
+|2.|connecting  cables| | | 05-10| |
 
 
 
