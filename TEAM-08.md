@@ -655,7 +655,7 @@ void loop()
 
 
 ##  Flowchart for subsystem 2 (sensing unit)
-![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flow%20chart.jpeg)
+![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flow%20chart%20sensor.PNG)
 
 ## Vinod Indi
 ## 1155
