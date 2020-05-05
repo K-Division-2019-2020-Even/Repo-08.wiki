@@ -512,7 +512,7 @@ void loop()
 
 
 
-![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/flowchart%20buzzer.jpj.PNG)
+![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/S.BUZZER%20FLOW.PNG)
 
 
 
