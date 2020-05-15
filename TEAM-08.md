@@ -940,19 +940,64 @@ void loop()
 
   }
 
+  else
+
+  {
+
+      // Buzzer Code
+
+    tone( 10, 600, 100);         // Send 600 Hz sound signal to buzzer for 100ms
+    
+    myservo1.write(0);            // servo returns to initial position.
+    
+    tone( 10, 600, 100);
+    
+    myservo2.write(0);
+    
+    tone( 10, 600, 100);
+    
+    myservo3.write(0);
+    
+    tone( 10, 600, 100);
+    
+    myservo4.write(0);
+    
+    tone( 10, 600, 100);
+    
+    for (pos = 0; pos <= 90 ; pos++) { // Two servo goes from 0 degrees to 90 degrees
+    
+    // in steps of 1 degree
+    
+    myservo1.write(pos);             // tell servo to go to position in variable 'pos'
+    
+    myservo2.write(pos);
+    
+    tone( 10, 600, 10);               // Send 600 Hz sound signal... for 10ms
+    
+    delay(15);				// waits 15ms for the servo to reach the position
+    
+  	}
+  
+    tone( 10, 400, 100);
+
+    
+    for (pos = 90; pos >= 0; pos--) { // Two servo goes from 90 degrees to 0 degrees
+    
+    myservo1.write(pos);             // tell servo to go to position in variable 'pos'
+    
+    myservo2.write(pos);
+    
+    tone( 10, 600, 10);
+    
+    delay(15);                       // waits 15ms for the servo to reach the position
+    
+  	}
+  
+    tone( 10, 400, 100);               
   
 }
             
-
-
-
-
-
-
-
-
-
-
+}
 
 
 
