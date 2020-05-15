@@ -618,64 +618,6 @@ void loop()
 
 
 
-## Flow chart for Notification Unit
-
-
-
-
-
-
-
-
-
-
-
-![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/S.BUZZER%20FLOW.PNG)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ##  Overall flowchart -
 
@@ -773,6 +715,75 @@ void loop()
 
 
 ##  Flowchart for subsystem 2 (sensing unit)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Flow chart for Notification Unit
+
+
+
+
+
+
+
+
+
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-08/blob/master/S.BUZZER%20FLOW.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
