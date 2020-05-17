@@ -1022,4 +1022,5 @@ void loop()
 |7|connecting cables|-|-|20-30|-|
 |8|Body|acrylic sheet|30cm*15cm|1|Bending,laser cutting |
 |9|Nuts|-|-|25-30|-|
-|10|Bolts|-|-|30-40|-|      
+|10|Bolts|-|-|30-40|-| 
+|11|Buzzer|-| -|1|-|    
